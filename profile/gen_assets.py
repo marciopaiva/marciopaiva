@@ -20,27 +20,33 @@ PROJECTS = [
     ("runic", "runic-ssh", "Runic SSH",
      "Open-source SSH and SFTP client for people who live in a terminal. Small, auditable, cross-platform.",
      ["Rust", "Tauri", "TypeScript"], RUST, 10),
-    ("tupa", "tupalang", "Tupã",
-     "Typed policy and strategy DSL for Rust. Deterministic, auditable decision pipelines published on crates.io.",
-     ["Rust", "DSL", "crates.io"], RUST, 3),
     ("hotrod", "infinispan-hotrod-rs", "infinispan-hotrod-rs",
-     "Pure Rust Hot Rod client for Infinispan and Red Hat Data Grid, with a PHP extension and Laravel, Symfony and PSR packages.",
-     ["Rust", "PHP ext", "Tokio"], SKY, 1),
-    ("viper", "vipertrade", "ViperTrade",
-     "Lead trader bot for Bybit copy trading, driven by Tupã strategies. Paper, testnet and mainnet modes.",
-     ["Rust", "Tupã", "Containers"], TEAL, 2),
+     "Pure Rust client for the Infinispan Hot Rod binary protocol, plus a PHP extension bridge.",
+     ["Rust", "Tokio", "PHP ext"], RUST, 1),
+    ("inf-php", "infinispan-php", "infinispan-php",
+     "PIE package for the infinispan PHP extension: a Hot Rod client for Infinispan and Red Hat Data Grid.",
+     ["PHP", "PIE", "Hot Rod"], SKY, 1),
+    ("inf-laravel", "infinispan-laravel", "infinispan-laravel",
+     "Laravel cache store, atomic locks and session driver for Infinispan, through the infinispan PHP extension.",
+     ["PHP", "Laravel", "Cache"], TEAL, 1),
+    ("inf-symfony", "infinispan-symfony", "infinispan-symfony",
+     "Symfony cache adapter, session handler and lock store, with a bundle, for Infinispan.",
+     ["PHP", "Symfony", "Bundle"], INDIGO, 1),
+    ("inf-psr", "infinispan-psr", "infinispan-psr",
+     "PSR-16 and PSR-6 caches and a PHP session handler for Infinispan and Red Hat Data Grid.",
+     ["PHP", "PSR-6", "PSR-16"], SKY, 1),
+    ("inf-stubs", "infinispan-stubs", "infinispan-stubs",
+     "Stubs of the infinispan PHP extension, for IDEs, PHPStan and Psalm.",
+     ["PHP", "PHPStan", "Psalm"], BLUE, 1),
+    ("inf-laravel-rust", "laravel-rust-infinispan", "laravel-rust-infinispan",
+     "Infinispan cache and session drivers for Laravel, written in Rust, over the Hot Rod protocol.",
+     ["Rust", "Laravel", "Hot Rod"], RUST, 0),
     ("molecule", "molecule-systemd-images", "molecule-systemd-images",
      "Base container images with systemd for testing Ansible roles with the Molecule framework.",
      ["Docker", "Ansible", "Molecule"], BLUE, 23),
-    ("okd", "ansible-cluster-okd-kvm", "OKD on KVM",
-     "Ansible playbook that installs a full OKD (OpenShift) cluster on a local machine with KVM and libvirt.",
-     ["Ansible", "OKD", "KVM"], INDIGO, 3),
     ("insights", "insights4you-jekyll-theme", "Insights4YOU",
      "Sleek Jekyll theme inspired by the Tabler admin dashboard, ready for GitHub Pages.",
      ["Jekyll", "SCSS", "Pages"], CYAN, 1),
-    ("ebook", "ia-do-zero-a-producao", "IA do Zero à Produção",
-     "Hands-on eBook (pt-BR) on building AI products, from the first idea to applications running in production.",
-     ["eBook", "Quarto", "AI"], TEAL, 0),
 ]
 
 SECTIONS = [("about", "01"), ("projects", "02"), ("stack", "03"), ("activity", "04"), ("contact", "05")]
@@ -141,13 +147,12 @@ def header():
 
 # ------------------------------------------------------------------ about
 def about():
-    W, H = 880, 262
+    W, H = 880, 232
     rows = [
         ("role", '"Solution Architect @ Sicoob"', TEXT),
         ("based_in", '"Brasília, DF, Brazil"', TEXT),
         ("focus", "[cloud, kubernetes, openshift, automation, rust]", SKY),
-        ("building", "[runic-ssh, tupã, infinispan-hotrod-rs, vipertrade]", RUST),
-        ("writing", '"IA do Zero à Produção" (eBook)', TEAL),
+        ("building", "[runic-ssh, infinispan-hotrod-rs, infinispan for php]", RUST),
         ("motto", '"Turning complex challenges into scalable solutions"', MUTED),
     ]
     out = [panel(W, H),

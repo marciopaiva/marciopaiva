@@ -13,20 +13,22 @@
 ## <img src="profile/title-about.svg" width="880" alt="01 about" />
 
 <p align="center">
-  <img src="profile/about.svg" width="880" alt="Solution Architect at Sicoob in Brasília. Focus on cloud, Kubernetes, OpenShift, automation and Rust. Building runic-ssh, Tupã, infinispan-hotrod-rs and ViperTrade." />
+  <img src="profile/about.svg" width="880" alt="Solution Architect at Sicoob in Brasília. Focus on cloud, Kubernetes, OpenShift, automation and Rust. Building runic-ssh and the Infinispan Hot Rod clients for Rust and PHP." />
 </p>
 
 ## <img src="profile/title-projects.svg" width="880" alt="02 projects" />
 
 <p align="center">
   <a href="https://github.com/marciopaiva/runic-ssh"><img src="profile/project-runic.svg" width="49%" alt="Runic SSH" /></a>
-  <a href="https://github.com/marciopaiva/tupalang"><img src="profile/project-tupa.svg" width="49%" alt="Tupã" /></a>
   <a href="https://github.com/marciopaiva/infinispan-hotrod-rs"><img src="profile/project-hotrod.svg" width="49%" alt="infinispan-hotrod-rs" /></a>
-  <a href="https://github.com/marciopaiva/vipertrade"><img src="profile/project-viper.svg" width="49%" alt="ViperTrade" /></a>
+  <a href="https://github.com/marciopaiva/infinispan-php"><img src="profile/project-inf-php.svg" width="49%" alt="infinispan-php" /></a>
+  <a href="https://github.com/marciopaiva/infinispan-laravel"><img src="profile/project-inf-laravel.svg" width="49%" alt="infinispan-laravel" /></a>
+  <a href="https://github.com/marciopaiva/infinispan-symfony"><img src="profile/project-inf-symfony.svg" width="49%" alt="infinispan-symfony" /></a>
+  <a href="https://github.com/marciopaiva/infinispan-psr"><img src="profile/project-inf-psr.svg" width="49%" alt="infinispan-psr" /></a>
+  <a href="https://github.com/marciopaiva/infinispan-stubs"><img src="profile/project-inf-stubs.svg" width="49%" alt="infinispan-stubs" /></a>
+  <a href="https://github.com/marciopaiva/laravel-rust-infinispan"><img src="profile/project-inf-laravel-rust.svg" width="49%" alt="laravel-rust-infinispan" /></a>
   <a href="https://github.com/marciopaiva/molecule-systemd-images"><img src="profile/project-molecule.svg" width="49%" alt="molecule-systemd-images" /></a>
-  <a href="https://github.com/marciopaiva/ansible-cluster-okd-kvm"><img src="profile/project-okd.svg" width="49%" alt="OKD on KVM" /></a>
   <a href="https://github.com/marciopaiva/insights4you-jekyll-theme"><img src="profile/project-insights.svg" width="49%" alt="Insights4YOU Jekyll theme" /></a>
-  <a href="https://github.com/marciopaiva/ia-do-zero-a-producao"><img src="profile/project-ebook.svg" width="49%" alt="IA do Zero à Produção eBook" /></a>
 </p>
 
 ## <img src="profile/title-stack.svg" width="880" alt="03 stack" />

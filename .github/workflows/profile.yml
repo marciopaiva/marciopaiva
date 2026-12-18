@@ -1,0 +1,53 @@
+name: Refresh profile cards
+
+on:
+  push:
+    branches: [main]
+    paths: ["profile/*.py", ".github/workflows/profile.yml"]
+  schedule:
+    - cron: "23 6 * * *"   # daily, around 03:00 in Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Project cards (star counts)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python profile/gen_assets.py
+
+      # Activity cards need a personal token with `repo` and `read:user`
+      # to count private work; without it they are left untouched.
+      - name: Activity cards
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::notice::METRICS_TOKEN is not set; keeping the current activity cards."
+          else
+            python profile/gen_stats.py
+          fi
+
+      - name: Commit changes
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet || git commit -m "Refresh profile cards"
+          git push

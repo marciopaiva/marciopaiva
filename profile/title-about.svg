@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 46" width="880" height="46" role="img">
+<title>01 about</title>
+<text x="0" y="32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="20" font-weight="700" fill="#22d3ee" text-anchor="start" >❯</text><text x="28" y="32" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="22" font-weight="700" fill="#e4ecf7" text-anchor="start" >~/about</text><line x1="142" y1="25" x2="834" y2="25" stroke="#1c2a45" stroke-width="1.5" stroke-dasharray="880" stroke-dashoffset="880"><animate attributeName="stroke-dashoffset" from="880" to="0" dur="1s" begin=".2s" fill="freeze"/></line><text x="880" y="31" font-family="'JetBrains Mono','Cascadia Code',Consolas,'SF Mono',Menlo,monospace" font-size="13" font-weight="600" fill="#7b8ba8" text-anchor="end" >01</text>
+</svg>
